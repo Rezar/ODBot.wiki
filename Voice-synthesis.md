@@ -1,0 +1,1 @@
+There are many good solutions for speak synthesis. However, we chose to go with [eSpeak](http://espeak.sourceforge.net/) because it was very simple and non-blocking since it can be called through terminal as a command. 
