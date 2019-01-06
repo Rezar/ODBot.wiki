@@ -13,3 +13,5 @@ Be aware that RPI already has default audio input / output settings. This means 
 
 Also, if you're using 4 mic hat as your microphone, keep in mind that you need to install drivers yourself and may need to make modifications on their drivers to utilize it with voice recognition software like CMUSphinx. For this, please take a lot at [this folder.](https://github.com/Rezar/ODBot/tree/master/voice-engine-patch)
 
+
+If you're using Mic Array v2.0, keep in mind that you need to run the python script as admin because of its access to usb. 
